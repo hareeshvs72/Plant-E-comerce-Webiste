@@ -1,0 +1,49 @@
+#section2-container
+{
+     background-color: #164e2d ;
+    width: 100%;
+    
+    overflow: hidden;
+    color: white;
+}
+.whiteBar{
+    width: 2px;
+    height: 60px;
+    background-color: white;
+    border-radius: 0;
+}
+/* .paymnetservice{
+    max-width: 400px;
+} */
+#bigsale{
+    background-color: rgba(128, 128, 128, 0.382);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    
+}
+#bigsale img{
+    width: 200px;
+}
+#bigsale h6{
+    font-weight: 800;
+}
+#bigsale h4{
+    font-weight: 600;
+    font-size: 40px;
+    max-width: 50px;
+}
+#bigsale a{
+    color: orange;
+}
+@media (max-width: 768px) {
+  .whiteBar {
+    width: 60px;
+    height: 1px; /* horizontal on small screens */
+    margin: 10px 0;
+  }
+}
+.fa-solid:hover{
+    color: orange !important;
+}

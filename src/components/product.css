@@ -1,0 +1,37 @@
+#prodcutbar{
+    width: 150px ;
+    height: 2px ;
+    background-color: green ;
+    display: inline-block;
+}
+#platimages{
+    background: #d1c8c8be;
+     border-radius: 30px;
+     
+}
+#conatiner-item{
+position: relative;
+}
+#platimages img{
+    width: 100%;
+    border-radius: 30px;
+}
+#platimages h6{
+    color: orange;
+}
+#conatiner-item span{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px;
+    border-radius: 50%;
+    background-color:rgba(255, 255, 255, 0.468);
+}
+#platimages img:hover{
+    background-color: green;
+    transition: .3s;
+
+}
+#platimages img:hover #conatiner-item span{
+      background-color:rgba(255, 255, 255, 0.468);
+}
