@@ -4,11 +4,19 @@
 }
 
 #container{
-    background-color: rgba(0, 128, 0, 0.734);
+    background-color: #164e2de1 ;
     width: 100%;
     height: 100vh;
     overflow-x: hidden;
 }
+.navbar-headdings{
+    font-weight: 700;
+   color: white !important;
+}
+.navbar-headdings:hover{
+     color: orange !important;
+}
+
 #headding{
     max-width: 400px;
     font-weight: 800;
@@ -17,6 +25,9 @@
     
     color: orange;
     
+}
+.bg-orangearrow{
+    background-color: rgba(242, 255, 0, 0.856) !important;
 }
 #headrerimage{
     max-width: 400px !important;
@@ -64,3 +75,59 @@
 #section2{
     height: 80vh;
 }
+
+@media (max-width: 768px) {
+  #container{
+    height: 55vh;
+    overflow-y: hidden;
+    
+}
+}
+.btn-orange{
+    background-color: orange;
+    color: white;
+    
+}
+.btn-orange:hover{
+     background-color: rgba(255, 166, 0, 0.614);
+     color: black;
+}
+
+
+/* all page animation */
+
+.autoshow{
+    animation: autoShowAnimation both;
+    animation-timeline: view(70% 5%);
+    transition: 2s;
+}
+
+@keyframes autoShowAnimation{
+    from{
+        opacity: 0;
+        transform: translateY(200px) scale(0.3);
+    }
+    to{
+         opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+     
+}
+
+.autoslide{
+     animation: autoslideanimation both;
+     animation-timeline: view(70% 10% );
+}
+@keyframes autoslideanimation{
+    from{
+         opacity: 0;
+         transform: translateX(200px)  scale(.3);
+    }
+    to{
+              opacity: 1;
+         transform: translateX(0px) scale(1);
+    }
+
+    
+} 
+
